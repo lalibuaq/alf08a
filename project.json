@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_alf",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_08a_alf.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 467295,
+  "files": [
+    "47.png",
+    "agua-resized.jpg",
+    "agua.mp3",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "luna-resized.jpg",
+    "luna.mp3",
+    "nube-resized.jpg",
+    "nube.mp3",
+    "prelit_08a_alf.jclic",
+    "prelit_08a_alf.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "sol-resized.jpg",
+    "sol.mp3",
+    "tierra-resized.jpg",
+    "tierra.mp3",
+    "tornado-resized.jpg",
+    "tornado.mp3"
+  ]
+}
